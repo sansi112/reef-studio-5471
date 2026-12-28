@@ -1,0 +1,4 @@
+﻿shot,title,start_frame,end_frame,local_in,local_out,seconds,start_tc,end_tc,project,sequence,preview,contact,action,controls
+SH01,接口特写与拿起,1,240,1,240,10,00:00:00:00,00:00:09:23,01_project/SH01.blend,04_render/SH01/,08_preview/SH01.mp4,08_preview/SH01.jpg,从接口近景拉远，交代底座与分离的刷头。手握住握柄并提起。,Wrist、Carry
+SH02,装配与启动,241,480,1,240,10,00:00:10:00,00:00:19:23,01_project/SH02.blend,04_render/SH02/,08_preview/SH02.mp4,08_preview/SH02.jpg,刷头沿接口下移装入，拇指按键，指示灯点亮，转到刷毛近景。,Head、Switch、Thumb、Oscillator
+SH03,停机与归座,481,720,1,240,10,00:00:20:00,00:00:29:23,01_project/SH03.blend,04_render/SH03/,08_preview/SH03.mp4,08_preview/SH03.jpg,刷头停止摆动，握柄放回底座，手松开撤出，镜头停在整机。,Switch、Oscillator、Wrist、Carry

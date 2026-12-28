@@ -1,0 +1,35 @@
+﻿核对项,镜头,局部帧,总帧,起始时间码,结束时间码（含）,工程或成品,复现动作,核对依据与实测,同帧证据或记录
+接口特写与拿起,SH01,0001–0240,1–240,00:00:00:00,00:00:09:23,01_project/SH01.blend,播放本镜小样，检查Wrist、Carry的动作。,从接口近景拉远，交代底座与分离的刷头。手握住握柄并提起。,08_preview/SH01.mp4
+可编辑镜头、模型、材质、相机及缓存,SH01,0001–0240,1–240,00:00:00:00,00:00:09:23,01_project/SH01.blend,用出厂设置打开源工程，切换到相机视图，查看对象、节点、动画曲线和刚体世界缓存。,PASS SH01 meshes 333 materials 14 bones 10 camera keys 5 cache 0 241 Cycles 12 AgX,08_preview/Checks/Production.txt
+逐帧输出,SH01,0001–0240,1–240,00:00:00:00,00:00:09:23,01_project/SH01.blend,查看分辨率、采样、色彩变换、图序头和连续编号。,1920×1080，24 fps，Cycles 12 采样，AgX，240 张 RGB 16 位 PNG。,08_preview/Checks/Continuity.json
+首中尾与小样,SH01,0001–0240,1–240,00:00:00:00,00:00:09:23,08_preview/SH01.mp4,对照第 1、120、240 帧，核对时间码。,960×540，24 fps，10 秒。,08_preview/SH01.jpg
+原图、重渲、成片,SH01,0001–0001,1–1,00:00:00:00,00:00:00:00,01_project/SH01.blend,重开该镜，按 F12。将结果与左图、成片对应帧比较。,总帧 1。逐帧平均绝对误差见 08_preview/Checks/Reproduction.csv。,08_preview/Checks/SH01_0001.jpg
+原图、重渲、成片,SH01,0120–0120,120–120,00:00:04:23,00:00:04:23,01_project/SH01.blend,重开该镜，按 F12。将结果与左图、成片对应帧比较。,总帧 120。逐帧平均绝对误差见 08_preview/Checks/Reproduction.csv。,08_preview/Checks/SH01_0120.jpg
+原图、重渲、成片,SH01,0240–0240,240–240,00:00:09:23,00:00:09:23,01_project/SH01.blend,重开该镜，按 F12。将结果与左图、成片对应帧比较。,总帧 240。逐帧平均绝对误差见 08_preview/Checks/Reproduction.csv。,08_preview/Checks/SH01_0240.jpg
+手指接触与提起,SH01,0148–0221,148–221,00:00:06:03,00:00:09:04,01_project/SH01.blend,查看 Carry 的 Latch | world 在第 149 帧接通。再播放至第 221 帧。,世界矩阵切换跳变量 0。,08_preview/Checks/Motion.json
+迁移与编辑,SH01,0120–0120,120–120,00:00:04:23,00:00:04:23,01_project/SH01.blend,副本内更改 Seat 基色，调整相机 X 关键帧，重烘并重新打开源工程。,三列依次为原图、试改重烘、重新打开后复原。,08_preview/Checks/Edit_test.jpg
+装配与启动,SH02,0001–0240,241–480,00:00:10:00,00:00:19:23,01_project/SH02.blend,播放本镜小样，检查Head、Switch、Thumb、Oscillator的动作。,刷头沿接口下移装入，拇指按键，指示灯点亮，转到刷毛近景。,08_preview/SH02.mp4
+可编辑镜头、模型、材质、相机及缓存,SH02,0001–0240,241–480,00:00:10:00,00:00:19:23,01_project/SH02.blend,用出厂设置打开源工程，切换到相机视图，查看对象、节点、动画曲线和刚体世界缓存。,PASS SH02 meshes 333 materials 14 bones 10 camera keys 7 cache 0 241 Cycles 12 AgX,08_preview/Checks/Production.txt
+逐帧输出,SH02,0001–0240,241–480,00:00:10:00,00:00:19:23,01_project/SH02.blend,查看分辨率、采样、色彩变换、图序头和连续编号。,1920×1080，24 fps，Cycles 12 采样，AgX，240 张 RGB 16 位 PNG。,08_preview/Checks/Continuity.json
+首中尾与小样,SH02,0001–0240,241–480,00:00:10:00,00:00:19:23,08_preview/SH02.mp4,对照第 1、120、240 帧，核对时间码。,960×540，24 fps，10 秒。,08_preview/SH02.jpg
+原图、重渲、成片,SH02,0001–0001,241–241,00:00:10:00,00:00:10:00,01_project/SH02.blend,重开该镜，按 F12。将结果与左图、成片对应帧比较。,总帧 241。逐帧平均绝对误差见 08_preview/Checks/Reproduction.csv。,08_preview/Checks/SH02_0001.jpg
+原图、重渲、成片,SH02,0120–0120,360–360,00:00:14:23,00:00:14:23,01_project/SH02.blend,重开该镜，按 F12。将结果与左图、成片对应帧比较。,总帧 360。逐帧平均绝对误差见 08_preview/Checks/Reproduction.csv。,08_preview/Checks/SH02_0120.jpg
+原图、重渲、成片,SH02,0240–0240,480–480,00:00:19:23,00:00:19:23,01_project/SH02.blend,重开该镜，按 F12。将结果与左图、成片对应帧比较。,总帧 480。逐帧平均绝对误差见 08_preview/Checks/Reproduction.csv。,08_preview/Checks/SH02_0240.jpg
+装配刷头,SH02,0011–0075,251–315,00:00:10:10,00:00:13:02,01_project/SH02.blend,查看 Head 沿 Z 轴下移 26.79 mm，检查刷头与接口的对齐。,核看对应动作的起、中、止帧。连续性可用本镜小样复核。,04_render/SH02/0011.png、04_render/SH02/0043.png、04_render/SH02/0075.png
+按下启动键,SH02,0095–0121,335–361,00:00:13:22,00:00:15:00,01_project/SH02.blend,对照 Thumb 和 Switch 的关键帧，第 109 帧看按键行程，随后看指示灯。,核看对应动作的起、中、止帧。连续性可用本镜小样复核。,04_render/SH02/0095.png、04_render/SH02/0108.png、04_render/SH02/0121.png
+刷头摆动,SH02,0110–0240,350–480,00:00:14:13,00:00:19:23,01_project/SH02.blend,检查 Oscillator 每 2 帧交替到 ±19°，看刷毛束与转盘一起运动。,核看对应动作的起、中、止帧。连续性可用本镜小样复核。,04_render/SH02/0110.png、04_render/SH02/0175.png、04_render/SH02/0240.png
+停机与归座,SH03,0001–0240,481–720,00:00:20:00,00:00:29:23,01_project/SH03.blend,播放本镜小样，检查Switch、Oscillator、Wrist、Carry的动作。,刷头停止摆动，握柄放回底座，手松开撤出，镜头停在整机。,08_preview/SH03.mp4
+可编辑镜头、模型、材质、相机及缓存,SH03,0001–0240,481–720,00:00:20:00,00:00:29:23,01_project/SH03.blend,用出厂设置打开源工程，切换到相机视图，查看对象、节点、动画曲线和刚体世界缓存。,PASS SH03 meshes 333 materials 14 bones 10 camera keys 6 cache 0 241 Cycles 12 AgX,08_preview/Checks/Production.txt
+逐帧输出,SH03,0001–0240,481–720,00:00:20:00,00:00:29:23,01_project/SH03.blend,查看分辨率、采样、色彩变换、图序头和连续编号。,1920×1080，24 fps，Cycles 12 采样，AgX，240 张 RGB 16 位 PNG。,08_preview/Checks/Continuity.json
+首中尾与小样,SH03,0001–0240,481–720,00:00:20:00,00:00:29:23,08_preview/SH03.mp4,对照第 1、120、240 帧，核对时间码。,960×540，24 fps，10 秒。,08_preview/SH03.jpg
+原图、重渲、成片,SH03,0001–0001,481–481,00:00:20:00,00:00:20:00,01_project/SH03.blend,重开该镜，按 F12。将结果与左图、成片对应帧比较。,总帧 481。逐帧平均绝对误差见 08_preview/Checks/Reproduction.csv。,08_preview/Checks/SH03_0001.jpg
+原图、重渲、成片,SH03,0120–0120,600–600,00:00:24:23,00:00:24:23,01_project/SH03.blend,重开该镜，按 F12。将结果与左图、成片对应帧比较。,总帧 600。逐帧平均绝对误差见 08_preview/Checks/Reproduction.csv。,08_preview/Checks/SH03_0120.jpg
+原图、重渲、成片,SH03,0240–0240,720–720,00:00:29:23,00:00:29:23,01_project/SH03.blend,重开该镜，按 F12。将结果与左图、成片对应帧比较。,总帧 720。逐帧平均绝对误差见 08_preview/Checks/Reproduction.csv。,08_preview/Checks/SH03_0240.jpg
+停机,SH03,0001–0020,481–500,00:00:20:00,00:00:20:19,01_project/SH03.blend,第 8 帧看第二次按压，第 9 帧看刷头归中，再看指示灯熄灭。,核看对应动作的起、中、止帧。连续性可用本镜小样复核。,04_render/SH03/0001.png、04_render/SH03/0010.png、04_render/SH03/0020.png
+落位与松开,SH03,0078–0212,558–692,00:00:23:05,00:00:28:19,01_project/SH03.blend,看展台触底点、局部第 84 帧解除约束及之后的手部轨迹。,世界矩阵切换跳变量 0。,08_preview/Checks/Motion.json
+动作轨迹,SH01–SH03,各 1–240,1–720,00:00:00:00,00:00:29:23,01_project/SH02.blend,按镜头复查动画数据，查看轨迹记录。,检查全部 720 帧的抓取矩阵。总帧 149 和 564 切换约束，世界矩阵最大分量跳变量分别为 0 和 0。跟随或静置矩阵的最大分量差为 0。对总帧 51–693 内按镜头去重后的 326 个相对姿态，检查手部与产品，所查网格组合未发现表面交叉。该抽查不覆盖所有内部装配件。轨迹列依次为总帧、Carry 的 X/Y/Z 位移和矩阵最大分量差。,08_preview/Checks/Motion.json
+图序剪辑与音效,SH01–SH03,各 1–240,1–720,00:00:00:00,00:00:29:23,05_edit/Master.blend,在序列编辑器检查总帧 240/241、480/481 两处切点和音轨范围。,三段图序各 240 帧，音效起止为 1–720 帧。,08_preview/Checks/Production.txt
+成片,SH01–SH03,各 1–240,1–720,00:00:00:00,00:00:29:23,07_output/Reef_v1.0.mp4,完整解码并与图序比对九个时间码。,30 秒，H.264/AAC。缩略图重渲 MAE 最高 0.00666，成片 MAE 最高 0.82252。,08_preview/Checks/Reproduction.csv
+依赖与目录,SH01–SH03,各 1–240,1–720,00:00:00:00,00:00:29:23,manifest.json,检查 8 个目录并按 SHA-256 校验文件。,三镜内嵌资产和缓存，剪辑读取相对路径。,SHA256SUMS.txt
+资产及授权,SH01–SH03,各 1–240,1–720,00:00:00:00,00:00:29:23,rights.md,按附件中的来源编号核对授权范围、署名及第三方依赖。,权属说明和未签署的逐文件附件随项目提供。,contract_files.csv、third_party.csv
+结算与审片,SH01–SH03,各 1–240,1–720,00:00:00:00,00:00:29:23,delivery.md,查看成片后在平台按时间码反馈。,按有效秒数 × 25 元结算。客户意见待确认。,feedback.md
